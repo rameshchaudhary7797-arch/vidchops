@@ -82,6 +82,27 @@ const {
         --vc-red-hover: #4338CA;
       }
 
+      .marquee-track,
+      .testimonials-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 24px !important;
+        animation: none !important;
+        width: 100% !important;
+      }
+
+      .marquee-track > * {
+        width: 100% !important;
+        min-width: 0 !important;
+      }
+
+      @media (max-width: 768px) {
+        .marquee-track,
+        .testimonials-grid {
+          grid-template-columns: 1fr !important;
+        }
+      }
+
       img,
       svg {
         display: block;
