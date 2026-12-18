@@ -155,19 +155,33 @@
   }
   :global(#mobile-nav button),
   :global(#mobile-nav button span),
+  :global(#mobile-nav .mobile-sub summary),
+  :global(#mobile-nav .mobile-sub summary span),
   :global(#mobile-nav .mobile-sub-toggle),
   :global(#mobile-nav a) {
     color: #FFFFFF !important;
     background: transparent !important;
     transition: color 0.18s ease !important;
   }
+  :global(#mobile-nav .mobile-sub summary svg) {
+    color: #FFFFFF !important;
+    stroke: currentColor !important;
+    transition: color 0.18s ease, transform 0.2s ease !important;
+  }
   :global(#mobile-nav .mobile-drawer-links > a),
+  :global(#mobile-nav .mobile-sub summary),
   :global(#mobile-nav .mobile-sub-toggle) {
     padding: 12px 4px !important;
     border-radius: 0 !important;
     border-bottom: 1px solid rgba(255, 255, 255, 0.22) !important;
   }
   :global(#mobile-nav .mobile-drawer-links > a:hover),
+  :global(#mobile-nav .mobile-sub summary:hover),
+  :global(#mobile-nav .mobile-sub summary:hover span),
+  :global(#mobile-nav .mobile-sub summary:hover svg),
+  :global(#mobile-nav .mobile-sub[open] summary),
+  :global(#mobile-nav .mobile-sub[open] summary span),
+  :global(#mobile-nav .mobile-sub[open] summary svg),
   :global(#mobile-nav .mobile-sub-toggle:hover),
   :global(#mobile-nav .mobile-sub-toggle[aria-expanded="true"]) {
     background: transparent !important;
