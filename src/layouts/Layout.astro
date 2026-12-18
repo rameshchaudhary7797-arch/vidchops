@@ -209,9 +209,24 @@ const {
         padding: 0 !important;
         background: #0F172A !important;
         border: 10px solid #0F172A !important;
+        border-top-width: 16px !important;
+        border-bottom-width: 18px !important;
         outline: 1px solid #334155 !important;
         border-radius: 16px !important;
         box-shadow: 0 14px 32px rgba(15, 23, 42, 0.18) !important;
+        position: relative !important;
+      }
+      #panel-long .video-facade::before {
+        content: "" !important;
+        position: absolute !important;
+        top: -10px !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        width: 6px !important;
+        height: 6px !important;
+        border-radius: 50% !important;
+        background: #475569 !important;
+        z-index: 5 !important;
       }
       #panel-vertical .video-facade {
         padding: 0 !important;
