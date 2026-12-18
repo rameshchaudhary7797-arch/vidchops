@@ -225,13 +225,26 @@ const {
       #panel-vertical .video-facade::before {
         content: "" !important;
         position: absolute !important;
-        top: 6px !important;
+        top: 8px !important;
         left: 50% !important;
         transform: translateX(-50%) !important;
-        width: 42px !important;
+        width: 56px !important;
+        height: 12px !important;
+        border-radius: 999px !important;
+        background: #050507 !important;
+        border: 1px solid #334155 !important;
+        z-index: 5 !important;
+      }
+      #panel-vertical .video-facade::after {
+        content: "" !important;
+        position: absolute !important;
+        bottom: 6px !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        width: 72px !important;
         height: 4px !important;
         border-radius: 999px !important;
-        background: #475569 !important;
+        background: rgba(255, 255, 255, 0.45) !important;
         z-index: 5 !important;
       }
 
