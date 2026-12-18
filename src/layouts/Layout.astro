@@ -25,10 +25,10 @@ const {
     <link
       rel="preload"
       as="style"
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
     />
     <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <style is:inline>
@@ -62,7 +62,7 @@ const {
       html {
         scroll-behavior: smooth;
         scroll-padding-top: 84px;
-        font-family: "Roboto", -apple-system, BlinkMacSystemFont,
+        font-family: "Montserrat", -apple-system, BlinkMacSystemFont,
           "Segoe UI", Roboto, sans-serif;
         color: var(--text);
         background: var(--bg);
@@ -71,7 +71,7 @@ const {
       }
 
       h1, h2, h3, h4 {
-        font-family: "Roboto", -apple-system, BlinkMacSystemFont, sans-serif;
+        font-family: "Montserrat", -apple-system, BlinkMacSystemFont, sans-serif;
         letter-spacing: -0.025em;
       }
 
@@ -180,12 +180,15 @@ const {
       }
       .hero-split-media::after {
         content: "" !important;
-        display: block !important;
-        width: 44px !important;
-        height: 4px !important;
-        border-radius: 999px !important;
-        background: #475569 !important;
-        margin: 12px auto -10px !important;
+        position: absolute !important;
+        left: 50% !important;
+        bottom: -26px !important;
+        transform: translateX(-50%) !important;
+        width: 140px !important;
+        height: 24px !important;
+        background: linear-gradient(180deg, #334155 0%, #1E293B 65%, #475569 100%) !important;
+        clip-path: polygon(25% 0%, 75% 0%, 100% 100%, 0% 100%) !important;
+        border-radius: 0 0 6px 6px !important;
       }
       @media (max-width: 960px) {
         .hero-split-grid {
