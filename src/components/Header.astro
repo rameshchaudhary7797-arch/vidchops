@@ -158,50 +158,54 @@
   :global(#mobile-nav .mobile-sub-toggle),
   :global(#mobile-nav a) {
     color: #FFFFFF !important;
-    transition: background 0.18s ease, color 0.18s ease !important;
+    background: transparent !important;
+    transition: color 0.18s ease !important;
   }
   :global(#mobile-nav .mobile-drawer-links > a),
   :global(#mobile-nav .mobile-sub-toggle) {
-    padding: 12px 12px !important;
-    border-radius: 6px !important;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.2) !important;
+    padding: 12px 4px !important;
+    border-radius: 0 !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.22) !important;
   }
   :global(#mobile-nav .mobile-drawer-links > a:hover),
   :global(#mobile-nav .mobile-sub-toggle:hover),
   :global(#mobile-nav .mobile-sub-toggle[aria-expanded="true"]) {
-    background: rgba(0, 0, 0, 0.22) !important;
-    color: #FFFFFF !important;
+    background: transparent !important;
+    color: #CBD5E1 !important;
   }
-  :global(.mobile-sub-links) {
+  :global(#mobile-nav .mobile-sub-links) {
     background: #A31621 !important;
     padding: 0 !important;
     margin: 0 !important;
   }
-  :global(.mobile-sub-links a) {
+  :global(#mobile-nav .mobile-sub-links a) {
     color: #FFFFFF !important;
-    padding: 12px 20px !important;
+    padding: 12px 16px !important;
     border-bottom: 1px solid rgba(255, 255, 255, 0.16) !important;
     display: block !important;
   }
-  :global(.mobile-sub-links a:hover) {
-    background: rgba(0, 0, 0, 0.2) !important;
+  :global(#mobile-nav .mobile-sub-links a:hover) {
+    background: transparent !important;
+    color: #CBD5E1 !important;
   }
-  :global(.mobile-sub-links a:last-child) {
+  :global(#mobile-nav .mobile-sub-links a:last-child) {
     border-bottom: none !important;
   }
-  :global(.mobile-drawer .btn-primary) {
+  :global(#mobile-nav .btn-primary) {
     background: #09090B !important;
     color: #FFFFFF !important;
   }
-  :global(.mobile-drawer .btn-primary:hover) {
+  :global(#mobile-nav .btn-primary:hover) {
     background: #18181B !important;
+    color: #FFFFFF !important;
   }
-  :global(.mobile-drawer .btn-secondary) {
+  :global(#mobile-nav .btn-secondary) {
     background: #FFFFFF !important;
     border: none !important;
     color: #09090B !important;
   }
-  :global(.mobile-drawer .btn-secondary:hover) {
+  :global(#mobile-nav .btn-secondary:hover) {
     background: #F1F5F9 !important;
+    color: #09090B !important;
   }
 </style>
