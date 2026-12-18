@@ -102,18 +102,23 @@
 </script>
 
 <style>
-  /* Distinct Dark Submenu & Mobile Drawer for v2 */
+  /* Distinct Sharp Borderless Dark Submenu for v2 */
+  :global(.dropdown-menu),
   :global(.nav-dropdown-menu) {
     background: #09090B !important;
-    border: 1px solid #27272A !important;
-    border-radius: 10px !important;
+    border: none !important;
+    border-radius: 0 !important;
     box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35) !important;
-    padding: 6px !important;
+    padding: 0 !important;
+    overflow: hidden !important;
   }
+  :global(.dropdown-menu a),
   :global(.nav-dropdown-menu a) {
     color: #E2E8F0 !important;
-    border-radius: 6px !important;
+    border-radius: 0 !important;
+    border-bottom: 1px solid #18181B !important;
   }
+  :global(.dropdown-menu a:hover),
   :global(.nav-dropdown-menu a:hover) {
     background: #C81E2B !important;
     color: #FFFFFF !important;
