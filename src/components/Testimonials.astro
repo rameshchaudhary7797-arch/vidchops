@@ -96,9 +96,14 @@ const stories = [
           <blockquote class="review-card" style="background: var(--bg-soft);">
             <div class="stars">★★★★★</div>
             <p class="quote">"{r.quote}"</p>
-            <footer>
-              <strong>{r.name}</strong>
-              <span>{r.role}</span>
+            <footer style="display:flex; align-items:center; gap:12px;">
+              <span style="width:40px; height:40px; border-radius:50%; background:#0F172A; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:700; font-size:14px; flex-shrink:0; border:2px solid #E11D48;">
+                {r.name.split(" ").map((n) => n[0]).slice(0, 2).join("")}
+              </span>
+              <div>
+                <strong style="display:block;">{r.name}</strong>
+                <span>{r.role}</span>
+              </div>
             </footer>
           </blockquote>
         ))
