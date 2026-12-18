@@ -82,26 +82,38 @@ const {
         --vc-red-hover: #BE123C;
       }
 
-      .testimonials-grid,
-      .reviews-marquee-track {
+      .testimonials-grid {
         display: grid !important;
         grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
         gap: 24px !important;
         width: 100% !important;
-        max-width: 1120px !important;
+      }
+
+      .reviews-marquee-wrap {
+        max-width: 820px !important;
         margin: 0 auto !important;
-        padding: 0 24px !important;
+        overflow: hidden !important;
+        position: relative !important;
+        padding: 0 16px !important;
+      }
+
+      .reviews-marquee-track {
+        display: flex !important;
+        gap: 0 !important;
+        width: 100% !important;
         animation: none !important;
+        transition: transform 0.4s ease !important;
       }
 
       .reviews-marquee-track > .review-card {
+        flex: 0 0 100% !important;
         width: 100% !important;
-        min-width: 0 !important;
+        min-width: 100% !important;
+        box-sizing: border-box !important;
       }
 
       @media (max-width: 768px) {
-        .testimonials-grid,
-        .reviews-marquee-track {
+        .testimonials-grid {
           grid-template-columns: 1fr !important;
         }
       }
