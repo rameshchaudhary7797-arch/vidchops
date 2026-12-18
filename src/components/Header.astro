@@ -100,3 +100,46 @@
     link.addEventListener("click", () => setOpen(false));
   });
 </script>
+
+<style>
+  /* Distinct Dark Submenu & Mobile Drawer for v2 */
+  :global(.nav-dropdown-menu) {
+    background: #09090B !important;
+    border: 1px solid #27272A !important;
+    border-radius: 10px !important;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35) !important;
+    padding: 6px !important;
+  }
+  :global(.nav-dropdown-menu a) {
+    color: #E2E8F0 !important;
+    border-radius: 6px !important;
+  }
+  :global(.nav-dropdown-menu a:hover) {
+    background: #C81E2B !important;
+    color: #FFFFFF !important;
+  }
+
+  :global(.mobile-drawer) {
+    background: #09090B !important;
+    color: #FFFFFF !important;
+  }
+  :global(.mobile-drawer-head) {
+    border-bottom: 1px solid #27272A !important;
+  }
+  :global(.mobile-drawer-head img) {
+    filter: brightness(0) invert(1) !important;
+  }
+  :global(.mobile-drawer-close),
+  :global(.mobile-drawer-links a),
+  :global(.mobile-sub-toggle) {
+    color: #F8FAFC !important;
+    border-color: #27272A !important;
+  }
+  :global(.mobile-sub-links a) {
+    color: #CBD5E1 !important;
+  }
+  :global(.mobile-drawer-links a:hover),
+  :global(.mobile-sub-toggle:hover) {
+    color: #C81E2B !important;
+  }
+</style>
