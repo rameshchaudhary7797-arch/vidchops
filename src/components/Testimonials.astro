@@ -10,6 +10,7 @@ const stories = [
     role: "Doctor & Cosmetic Formulator",
     videoId: "546648566",
     duration: "Creator Case Study",
+    avatar: "https://vidchops.com/wp-content/uploads/2021/08/vanitta.webp",
   },
   {
     headline: '"Some of my best performing videos were edited by Vidchops."',
@@ -19,6 +20,7 @@ const stories = [
     role: "Entrepreneur, #1 Bestselling Author",
     videoId: "427706084",
     duration: "YouTube Growth Coach",
+    avatar: "https://vidchops.com/wp-content/uploads/2024/03/briang-6a51c38ea86154a687f708b76d6cfde5-2-1__opdb-op65fa0348d83cc2-38912704.jpg",
   },
   {
     headline: '"These guys do a killer job. Communication is super easy."',
@@ -37,6 +39,7 @@ const stories = [
     role: "Founder, Good Financial Cents",
     videoId: "564627839",
     duration: "Creator Case Study",
+    avatar: "https://vidchops.com/wp-content/uploads/2021/08/Jeff-Rose_avatar_1547901541-400x400-1.webp",
   },
   {
     headline: '"It\'s been a phenomenal experience from day one."',
@@ -168,9 +171,19 @@ const stories = [
               <p class="quote" style="margin:0; color:#334155; font-size:16px; line-height:1.65;">{r.quote}</p>
             </div>
             <footer style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:8px; background:#FFFFFF; border-top:1px solid #F1F5F9; padding:18px 28px 22px;">
-              <span style="width:44px; height:44px; border-radius:50%; background:#0F172A; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:700; font-size:14px; flex-shrink:0; border:2px solid #E11D48;">
-                {r.name.split(" ").map((n) => n[0]).slice(0, 2).join("")}
-              </span>
+              {r.avatar ? (
+                <img
+                  src={r.avatar}
+                  alt={r.name}
+                  loading="lazy"
+                  decoding="async"
+                  style="width:52px; height:52px; border-radius:50%; object-fit:cover; border:2px solid #E11D48; flex-shrink:0;"
+                />
+              ) : (
+                <span style="width:52px; height:52px; border-radius:50%; background:#0F172A; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:700; font-size:15px; flex-shrink:0; border:2px solid #E11D48;">
+                  {r.name.split(" ").map((n) => n[0]).slice(0, 2).join("")}
+                </span>
+              )}
               <div>
                 <strong style="display:block; color:#0F172A;">{r.name}</strong>
                 <span style="color:#E11D48; font-size:13px; font-weight:500;">{r.role}</span>
