@@ -83,10 +83,10 @@ const stories = [
                       alt={s.name}
                       loading="lazy"
                       decoding="async"
-                      style="width:38px; height:38px; border-radius:50%; object-fit:cover; border:2px solid #E11D48; flex-shrink:0;"
+                      style="width:38px; height:38px; border-radius:50%; object-fit:cover; border:2px solid #C81E2B; flex-shrink:0;"
                     />
                   ) : (
-                    <span style="width:38px; height:38px; border-radius:50%; background:#0F172A; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:700; font-size:12px; flex-shrink:0; border:2px solid #E11D48;">
+                    <span style="width:38px; height:38px; border-radius:50%; background:#0F172A; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:700; font-size:12px; flex-shrink:0; border:2px solid #C81E2B;">
                       {s.name.split(" ").map((n) => n[0]).slice(0, 2).join("")}
                     </span>
                   )}
@@ -167,7 +167,7 @@ const stories = [
     font-size: 14.5px;
   }
   .case-study-author span {
-    color: #E11D48;
+    color: #C81E2B;
     font-size: 13px;
     font-weight: 500;
   }
@@ -192,7 +192,7 @@ const stories = [
         [...stories, ...stories].map((r) => (
           <blockquote class="review-card" style="background:#FFFFFF; border:1px solid #E2E8F0; border-radius:16px; box-shadow:0 12px 32px rgba(15,23,42,0.06); padding:0; overflow:hidden; display:flex; flex-direction:column; justify-content:space-between;">
             <div style="padding:28px 28px 22px;">
-              <div style="font-size:44px; line-height:1; color:#E11D48; font-weight:800; margin-bottom:10px; opacity:0.85;">“</div>
+              <div style="font-size:44px; line-height:1; color:#C81E2B; font-weight:800; margin-bottom:10px; opacity:0.85;">“</div>
               <p class="quote" style="margin:0; color:#334155; font-size:16px; line-height:1.65;">{r.quote}</p>
             </div>
             <footer style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:8px; background:#FFFFFF; border-top:1px solid #F1F5F9; padding:18px 28px 22px;">
@@ -202,16 +202,16 @@ const stories = [
                   alt={r.name}
                   loading="lazy"
                   decoding="async"
-                  style="width:52px; height:52px; border-radius:50%; object-fit:cover; border:2px solid #E11D48; flex-shrink:0;"
+                  style="width:52px; height:52px; border-radius:50%; object-fit:cover; border:2px solid #C81E2B; flex-shrink:0;"
                 />
               ) : (
-                <span style="width:52px; height:52px; border-radius:50%; background:#0F172A; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:700; font-size:15px; flex-shrink:0; border:2px solid #E11D48;">
+                <span style="width:52px; height:52px; border-radius:50%; background:#0F172A; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:700; font-size:15px; flex-shrink:0; border:2px solid #C81E2B;">
                   {r.name.split(" ").map((n) => n[0]).slice(0, 2).join("")}
                 </span>
               )}
               <div>
                 <strong style="display:block; color:#0F172A;">{r.name}</strong>
-                <span style="color:#E11D48; font-size:13px; font-weight:500;">{r.role}</span>
+                <span style="color:#C81E2B; font-size:13px; font-weight:500;">{r.role}</span>
               </div>
             </footer>
           </blockquote>
