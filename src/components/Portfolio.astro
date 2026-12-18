@@ -43,11 +43,11 @@ const vertical = [
     </div>
 
     <div class="filter-bar" role="tablist" aria-label="Portfolio categories">
-      <button class="filter-btn active" data-tab="long">Long Form</button>
-      <button class="filter-btn" data-tab="vertical">Vertical</button>
+      <button class="filter-btn active" data-tab="vertical">Vertical</button>
+      <button class="filter-btn" data-tab="long">Long Form</button>
     </div>
 
-    <div id="tab-long" class="portfolio-grid-long">
+    <div id="tab-long" class="portfolio-grid-long" hidden>
       {
         longForm.map((item) => (
           <div class="portfolio-card">
@@ -57,7 +57,7 @@ const vertical = [
       }
     </div>
 
-    <div id="tab-vertical" class="portfolio-grid-vertical" hidden>
+    <div id="tab-vertical" class="portfolio-grid-vertical">
       {
         vertical.map((item) => (
           <div class="portfolio-card">
