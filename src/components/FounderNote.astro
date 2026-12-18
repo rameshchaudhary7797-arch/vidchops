@@ -35,12 +35,18 @@
       </div>
 
       <div class="founder-photo-wrap">
-        <img
-          src="https://vidchops.com/wp-content/uploads/2021/09/youtuber-video-editing.webp"
-          alt="VidChops Founder"
-          loading="lazy"
-          decoding="async"
-        />
+        <div class="founder-stage">
+          <img
+            src="https://vidchops.com/wp-content/uploads/2021/09/youtuber-video-editing.webp"
+            alt="Augie Johnston — Founder, VidChops"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="founder-tag">
+            <strong>Augie Johnston</strong>
+            <span>Founder, VidChops</span>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -141,13 +147,49 @@
   .founder-photo-wrap {
     display: flex;
     justify-content: center;
+    align-self: stretch;
   }
-  .founder-photo-wrap img {
-    max-width: 360px;
+  .founder-stage {
+    width: 100%;
+    background: radial-gradient(circle at 50% 35%, #3B0714 0%, #0F172A 78%);
+    border-radius: 16px;
+    padding: 28px 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    position: relative;
+    overflow: hidden;
+  }
+  .founder-stage img {
+    max-width: 310px;
     width: 100%;
     height: auto;
     display: block;
-    filter: drop-shadow(0 18px 28px rgba(15, 23, 42, 0.14));
+    filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.45));
+  }
+  .founder-tag {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    background: rgba(15, 23, 42, 0.86);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 10px;
+    padding: 10px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .founder-tag strong {
+    color: #FFFFFF;
+    font-size: 14px;
+  }
+  .founder-tag span {
+    color: #FDA4AF;
+    font-size: 12.5px;
+    font-weight: 600;
   }
   @media (max-width: 860px) {
     .founder-card {
