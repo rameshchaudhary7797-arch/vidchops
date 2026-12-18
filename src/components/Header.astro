@@ -153,18 +153,24 @@
   :global(.mobile-drawer-head) {
     display: none !important;
   }
-  :global(.mobile-drawer button),
-  :global(.mobile-drawer a) {
+  :global(#mobile-nav button),
+  :global(#mobile-nav button span),
+  :global(#mobile-nav .mobile-sub-toggle),
+  :global(#mobile-nav a) {
     color: #FFFFFF !important;
     transition: background 0.18s ease, color 0.18s ease !important;
   }
-  :global(.mobile-drawer-links > a:hover),
-  :global(.mobile-sub-toggle:hover) {
-    background: rgba(0, 0, 0, 0.16) !important;
-  }
-  :global(.mobile-drawer-links > a),
-  :global(.mobile-sub-toggle) {
+  :global(#mobile-nav .mobile-drawer-links > a),
+  :global(#mobile-nav .mobile-sub-toggle) {
+    padding: 12px 12px !important;
+    border-radius: 6px !important;
     border-bottom: 1px solid rgba(255, 255, 255, 0.2) !important;
+  }
+  :global(#mobile-nav .mobile-drawer-links > a:hover),
+  :global(#mobile-nav .mobile-sub-toggle:hover),
+  :global(#mobile-nav .mobile-sub-toggle[aria-expanded="true"]) {
+    background: rgba(0, 0, 0, 0.22) !important;
+    color: #FFFFFF !important;
   }
   :global(.mobile-sub-links) {
     background: #A31621 !important;
