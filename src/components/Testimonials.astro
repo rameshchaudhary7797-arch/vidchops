@@ -86,29 +86,29 @@ const stories = [
   </div>
 </section>
 
-<script>
-  (() => {
-    const track = document.querySelector(".reviews-marquee-track") as HTMLElement | null;
-    const prev = document.getElementById("rev-prev");
-    const next = document.getElementById("rev-next");
-    const counter = document.getElementById("rev-counter");
+<script is:inline>
+  document.addEventListener("DOMContentLoaded", function () {
+    var track = document.querySelector(".reviews-marquee-track");
+    var prev = document.getElementById("rev-prev");
+    var next = document.getElementById("rev-next");
+    var counter = document.getElementById("rev-counter");
     if (!track || !prev || !next || !counter) return;
-    const total = track.children.length;
-    let idx = 0;
-    const perView = () => (window.innerWidth <= 768 ? 1 : 2);
-    const maxIdx = () => Math.max(0, total - perView());
-    const update = () => {
-      const card = track.children[0] as HTMLElement | undefined;
-      const step = card ? card.offsetWidth + 24 : 0;
-      track.style.transform = `translateX(-${idx * step}px)`;
-      counter.textContent = `${idx + 1} / ${maxIdx() + 1}`;
-    };
-    prev.addEventListener("click", () => { idx = idx <= 0 ? maxIdx() : idx - 1; update(); });
-    next.addEventListener("click", () => { idx = idx >= maxIdx() ? 0 : idx + 1; update(); });
-    setInterval(() => { idx = idx >= maxIdx() ? 0 : idx + 1; update(); }, 4000);
+    var total = track.children.length;
+    var idx = 0;
+    function perView() { return window.innerWidth <= 768 ? 1 : 2; }
+    function maxIdx() { return Math.max(0, total - perView()); }
+    function update() {
+      var card = track.children[0];
+      var step = card ? card.offsetWidth + 24 : 0;
+      track.style.transform = "translateX(-" + (idx * step) + "px)";
+      counter.textContent = (idx + 1) + " / " + (maxIdx() + 1);
+    }
+    prev.addEventListener("click", function () { idx = idx <= 0 ? maxIdx() : idx - 1; update(); });
+    next.addEventListener("click", function () { idx = idx >= maxIdx() ? 0 : idx + 1; update(); });
+    setInterval(function () { idx = idx >= maxIdx() ? 0 : idx + 1; update(); }, 3500);
     window.addEventListener("resize", update);
     update();
-  })();
+  });
 </script>
 
 <section class="section" style="background: #ffffff; overflow: hidden;">
@@ -149,27 +149,27 @@ const stories = [
   </div>
 </section>
 
-<script>
-  (() => {
-    const track = document.querySelector(".reviews-marquee-track") as HTMLElement | null;
-    const prev = document.getElementById("rev-prev");
-    const next = document.getElementById("rev-next");
-    const counter = document.getElementById("rev-counter");
+<script is:inline>
+  document.addEventListener("DOMContentLoaded", function () {
+    var track = document.querySelector(".reviews-marquee-track");
+    var prev = document.getElementById("rev-prev");
+    var next = document.getElementById("rev-next");
+    var counter = document.getElementById("rev-counter");
     if (!track || !prev || !next || !counter) return;
-    const total = track.children.length;
-    let idx = 0;
-    const perView = () => (window.innerWidth <= 768 ? 1 : 2);
-    const maxIdx = () => Math.max(0, total - perView());
-    const update = () => {
-      const card = track.children[0] as HTMLElement | undefined;
-      const step = card ? card.offsetWidth + 24 : 0;
-      track.style.transform = `translateX(-${idx * step}px)`;
-      counter.textContent = `${idx + 1} / ${maxIdx() + 1}`;
-    };
-    prev.addEventListener("click", () => { idx = idx <= 0 ? maxIdx() : idx - 1; update(); });
-    next.addEventListener("click", () => { idx = idx >= maxIdx() ? 0 : idx + 1; update(); });
-    setInterval(() => { idx = idx >= maxIdx() ? 0 : idx + 1; update(); }, 4000);
+    var total = track.children.length;
+    var idx = 0;
+    function perView() { return window.innerWidth <= 768 ? 1 : 2; }
+    function maxIdx() { return Math.max(0, total - perView()); }
+    function update() {
+      var card = track.children[0];
+      var step = card ? card.offsetWidth + 24 : 0;
+      track.style.transform = "translateX(-" + (idx * step) + "px)";
+      counter.textContent = (idx + 1) + " / " + (maxIdx() + 1);
+    }
+    prev.addEventListener("click", function () { idx = idx <= 0 ? maxIdx() : idx - 1; update(); });
+    next.addEventListener("click", function () { idx = idx >= maxIdx() ? 0 : idx + 1; update(); });
+    setInterval(function () { idx = idx >= maxIdx() ? 0 : idx + 1; update(); }, 3500);
     window.addEventListener("resize", update);
     update();
-  })();
+  });
 </script>
