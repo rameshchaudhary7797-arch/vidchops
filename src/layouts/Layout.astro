@@ -116,68 +116,89 @@ const {
         color: #94A3B8 !important;
       }
 
-      /* Centered Editorial Hero Layout for v2 */
+      /* 2-Column Split Hero with TV Monitor Frame for v2 */
+      .hero-split {
+        background: linear-gradient(135deg, #0B1120 0%, #1E293B 100%) !important;
+        color: #FFFFFF !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+      }
       .hero-split-grid {
-        grid-template-columns: 1fr !important;
-        text-align: center !important;
-        max-width: 880px !important;
-        margin: 0 auto !important;
-      }
-
-      .hero-split-copy {
+        grid-template-columns: 1.05fr 0.95fr !important;
+        text-align: left !important;
+        max-width: 1200px !important;
         align-items: center !important;
-        display: flex !important;
-        flex-direction: column !important;
       }
-
+      .hero-split-copy {
+        align-items: flex-start !important;
+      }
       .hero-metrics-row,
       .hero-split-cta {
-        justify-content: center !important;
-      }
-
-      .hero-split-media {
-        max-width: 760px !important;
-        margin: 24px auto 0 !important;
-        width: 100% !important;
-      }
-
-      /* Light Editorial Hero for v2 */
-      .hero-split {
-        background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%) !important;
-        color: #0F172A !important;
-        border-bottom: 1px solid #E2E8F0 !important;
+        justify-content: flex-start !important;
       }
       .hero-pill {
-        background: transparent !important;
-        border: none !important;
-        color: #E11D48 !important;
+        background: rgba(225, 29, 72, 0.14) !important;
+        border: 1px solid rgba(225, 29, 72, 0.35) !important;
+        color: #FDA4AF !important;
         font-size: 12px !important;
         font-weight: 700 !important;
-        letter-spacing: 0.14em !important;
+        letter-spacing: 0.08em !important;
         text-transform: uppercase !important;
-        padding: 0 !important;
+        padding: 6px 14px !important;
+        border-radius: 999px !important;
       }
       .h1-white {
-        color: #0F172A !important;
+        color: #FFFFFF !important;
       }
       .hero-sub {
-        color: #475569 !important;
+        color: #CBD5E1 !important;
       }
       .hm-box {
-        background: #FFFFFF !important;
-        border: 1px solid #E2E8F0 !important;
-        color: #0F172A !important;
-        box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04) !important;
+        background: rgba(255, 255, 255, 0.06) !important;
+        border: 1px solid rgba(255, 255, 255, 0.12) !important;
+        color: #FFFFFF !important;
+        box-shadow: none !important;
       }
       .hm-box strong {
-        color: #0F172A !important;
+        color: #FFFFFF !important;
       }
       .hm-box span {
-        color: #64748B !important;
+        color: #94A3B8 !important;
       }
       .btn-white-pill {
+        background: #FFFFFF !important;
+        color: #0F172A !important;
+      }
+      .hero-split-media {
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 14px 14px 22px !important;
         background: #0F172A !important;
-        color: #FFFFFF !important;
+        border: 2px solid #334155 !important;
+        border-radius: 20px !important;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+        position: relative !important;
+      }
+      .hero-split-media::after {
+        content: "" !important;
+        display: block !important;
+        width: 44px !important;
+        height: 4px !important;
+        border-radius: 999px !important;
+        background: #475569 !important;
+        margin: 12px auto -10px !important;
+      }
+      @media (max-width: 960px) {
+        .hero-split-grid {
+          grid-template-columns: 1fr !important;
+          text-align: center !important;
+        }
+        .hero-split-copy {
+          align-items: center !important;
+        }
+        .hero-metrics-row,
+        .hero-split-cta {
+          justify-content: center !important;
+        }
       }
 
       img,
