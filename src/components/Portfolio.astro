@@ -1,0 +1,91 @@
+---
+import VideoFacade from "./VideoFacade.astro";
+
+const longForm = [
+  { title: "Long-Form YouTube Edit 1", videoId: "573343838" },
+  { title: "Long-Form YouTube Edit 2", videoId: "573337085" },
+  { title: "Long-Form YouTube Edit 3", videoId: "558629028" },
+  { title: "Long-Form YouTube Edit 4", videoId: "573333477" },
+];
+
+const vertical = [
+  {
+    title: "Vertical Short 1",
+    videoId: "1010153365",
+    thumb: "./thumbs/v1.webp",
+  },
+  {
+    title: "Vertical Short 2",
+    videoId: "1010150942",
+    thumb: "./thumbs/v2.webp",
+  },
+  {
+    title: "Vertical Short 3",
+    videoId: "1010155199",
+    thumb: "./thumbs/v3.webp",
+  },
+  {
+    title: "Vertical Short 4",
+    videoId: "1010155701",
+    thumb: "./thumbs/v4.webp",
+  },
+];
+---
+
+<section id="portfolio" class="section portfolio-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Our Edits, Your Wins</span>
+      <h2 class="h2">Edits built for retention and clicks.</h2>
+      <p class="lead">
+        Switch between Long Form and Vertical edits—click any video to play.
+      </p>
+    </div>
+
+    <div class="filter-bar" role="tablist" aria-label="Portfolio categories">
+      <button class="filter-btn active" data-tab="long">Long Form</button>
+      <button class="filter-btn" data-tab="vertical">Vertical</button>
+    </div>
+
+    <div id="tab-long" class="portfolio-grid-long">
+      {
+        longForm.map((item) => (
+          <div class="portfolio-card">
+            <VideoFacade videoId={item.videoId} title={item.title} />
+          </div>
+        ))
+      }
+    </div>
+
+    <div id="tab-vertical" class="portfolio-grid-vertical" hidden>
+      {
+        vertical.map((item) => (
+          <div class="portfolio-card">
+            <VideoFacade videoId={item.videoId} title={item.title} thumb={item.thumb} />
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<script>
+  const buttons = document.querySelectorAll<HTMLButtonElement>(".filter-btn");
+  const longGrid = document.getElementById("tab-long");
+  const vertGrid = document.getElementById("tab-vertical");
+
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const tab = btn.dataset.tab;
+      buttons.forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      if (tab === "vertical") {
+        longGrid?.setAttribute("hidden", "");
+        vertGrid?.removeAttribute("hidden");
+      } else {
+        vertGrid?.setAttribute("hidden", "");
+        longGrid?.removeAttribute("hidden");
+      }
+    });
+  });
+</script>

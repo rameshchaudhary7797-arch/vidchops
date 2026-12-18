@@ -1,0 +1,108 @@
+---
+import VideoFacade from "./VideoFacade.astro";
+
+const stories = [
+  {
+    headline: '"20M+ Views & 1,000+ Subscribers Per Day"',
+    quote:
+      "The world's only doctor and cosmetic formulator for Skin of Color, Dr. Vanita Rattan swears by VidChops for a complete video editing experience. Despite being a busy mom and running multiple clinics, she has gained more than 20 million views on YouTube.",
+    name: "Dr. Vanita Rattan",
+    role: "Doctor & Cosmetic Formulator",
+    videoId: "546648566",
+    duration: "Creator Case Study",
+  },
+  {
+    headline: '"Some of my best performing videos were edited by Vidchops."',
+    quote:
+      "I've published hundreds of videos to my YouTube Channel and I'm proud to say that Vidchops was a big part in editing many of those videos. They took my own style and made it better and today, I've learned a lot about video editing based on what Vidchops has done for my videos.",
+    name: "Brian G. Johnson",
+    role: "Entrepreneur, #1 Bestselling Author",
+    videoId: "427706084",
+    duration: "YouTube Growth Coach",
+  },
+  {
+    headline: '"These guys do a killer job. Communication is super easy."',
+    quote:
+      "One of the biggest ways Vidchops helps me out is they give me a ton of time to do stuff like handling my business and focusing on my videos. We don't have the time to do all the editing, and these guys do a killer job. If I can do it anyone can do it.",
+    name: "Kosmo's Q",
+    role: "BBQ Brand & YouTube Creator",
+    videoId: "427706771",
+    duration: "Creator Case Study",
+  },
+  {
+    headline: '"Clean, engaging edits delivered right on time."',
+    quote:
+      "VidChops takes all the editing stress off my plate. Their editors understand YouTube pacing and consistently deliver clean, engaging videos on time so I can focus on creating.",
+    name: "Jeff Rose",
+    role: "Founder, Good Financial Cents",
+    videoId: "564627839",
+    duration: "Creator Case Study",
+  },
+  {
+    headline: '"It\'s been a phenomenal experience from day one."',
+    quote:
+      "This is Grant Baldwin, the founder of The Speaker Lab. Several months ago we started working with Vidchops and let me tell you it's been a phenomenal experience. We didn't have a video editor on our team and Vidchops solved it completely.",
+    name: "Grant Baldwin",
+    role: "Founder, The Speaker Lab",
+    videoId: "427707909",
+    duration: "Creator Case Study",
+  },
+];
+---
+
+<section id="testimonials" class="section testimonials-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">We've Helped 1000's Of Creators Grow</span>
+      <h2 class="h2">The Doctor's & Creators' Secret to YouTube Domination</h2>
+      <p class="lead">Real creators. Real channels. Real results with VidChops.</p>
+    </div>
+
+    <div class="stories-stack">
+      {
+        stories.map((s) => (
+          <div class="spotlight-box">
+            <div class="spotlight-copy">
+              <h3>{s.headline}</h3>
+              <p>{s.quote}</p>
+              <strong>— {s.name}, {s.role}</strong>
+            </div>
+            <div class="spotlight-video">
+              <VideoFacade
+                videoId={s.videoId}
+                title={s.name}
+                duration={s.duration}
+              />
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background: #ffffff; overflow: hidden;">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Creator Reviews</span>
+      <h2 class="h2">What Creators & Brands Say About VidChops</h2>
+    </div>
+  </div>
+
+  <div class="reviews-marquee-wrap">
+    <div class="reviews-marquee-track">
+      {
+        [...stories, ...stories].map((r) => (
+          <blockquote class="review-card" style="background: var(--bg-soft);">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"{r.quote}"</p>
+            <footer>
+              <strong>{r.name}</strong>
+              <span>{r.role}</span>
+            </footer>
+          </blockquote>
+        ))
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,125 @@
+---
+---
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <div class="logo">
+        <img
+          src="https://vidchops.com/wp-content/uploads/2021/08/250-x-50-logo.webp"
+          alt="VidChops"
+          width="160"
+          height="32"
+          class="brand-logo footer-logo"
+        />
+      </div>
+      <p>
+        Dedicated video editing subscriptions for YouTubers, creators, and
+        growing brands.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <h4>Product</h4>
+        <a href="#benefits">Benefits</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="https://vidchops.com/blog/" target="_blank" rel="noopener noreferrer">Blog (WordPress)</a>
+        <a href="#testimonials">Case Studies</a>
+        <a href="#pricing">Book a Call</a>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© {new Date().getFullYear()} VidChops. All rights reserved.</span>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: var(--bg-dark);
+    color: #cbd5e1;
+    padding-top: 72px;
+    padding-bottom: 36px;
+  }
+
+  .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    gap: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .footer-brand {
+    max-width: 320px;
+  }
+
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 14px;
+  }
+
+  .logo-mark {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: var(--accent);
+    display: grid;
+    place-items: center;
+  }
+
+  .footer-brand p {
+    font-size: 14px;
+    color: #94a3b8;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 64px;
+  }
+
+  .footer-links h4 {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 14px;
+  }
+
+  .footer-links a {
+    display: block;
+    font-size: 14px;
+    color: #94a3b8;
+    margin-bottom: 10px;
+  }
+
+  .footer-links a:hover {
+    color: #ffffff;
+  }
+
+  .footer-bottom {
+    padding-top: 28px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #64748b;
+  }
+
+  @media (max-width: 768px) {
+    .footer-inner,
+    .footer-bottom {
+      flex-direction: column;
+      gap: 24px;
+    }
+  }
+</style>

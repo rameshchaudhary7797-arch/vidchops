@@ -1,0 +1,122 @@
+---
+const squad = [
+  {
+    title: "Retention Rocket",
+    sub: "Professional Editing",
+    desc: "Edits engineered to spike watch time turning casual scrollers into subscribers. Long form, shorts, podcasts – polished for every platform's cravings.",
+    path: "M13 2L3 14h9l-1 8 10-12h-9l1-8z",
+  },
+  {
+    title: "Click Magnet Factory",
+    sub: "Channel Management",
+    desc: "Data-driven titles, descriptions + thumbnails engineered for 10%+ CTR. We speak YouTube's algorithm fluently (so you don't have to).",
+    path: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4z",
+  },
+  {
+    title: "Creator Bootcamp",
+    sub: "Expert Coaching",
+    desc: "Learn from Augie Johnston's playbook. Grow faster, and dominate your niche. Tactics forged from 10,000+ hours growing channels to 6 figures.",
+    path: "M22 10v6M2 10l10-5 10 5-10 5zM6 12v5c3 3 9 3 12 0v-5",
+  },
+];
+
+const audiences = [
+  {
+    title: "YouTubers & Creators",
+    desc: "Scale from 1 video a month to 3+ uploads a week without burning out on timelines.",
+    path: "M15 10l4.553-2.276A1 1 0 0 1 21 8.618v6.764a1 1 0 0 1-1.447.894L15 14M5 18h8a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2z",
+  },
+  {
+    title: "Podcasters & Thought Leaders",
+    desc: "Turn every long-form episode into polished multi-cam YouTube videos and viral Shorts.",
+    path: "M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3zM19 10v2a7 7 0 0 1-14 0v-2M12 19v4M8 23h8",
+  },
+  {
+    title: "Marketing Agencies & Brands",
+    desc: "White-label overflow capacity with dedicated editors and 24–48h turnarounds.",
+    path: "M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM9 22V12h6v10",
+  },
+];
+---
+
+<section class="section" style="background: var(--bg-soft);">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Your YouTube Success Squad</span>
+      <h2 class="h2">Anything YouTube, Done for You</h2>
+      <p class="lead">
+        Algorithm-Crushing Videos, Thumbnails, & Skills – All Under One Roof (No
+        Hustle Required)
+      </p>
+    </div>
+
+    <div class="benefits-grid">
+      {
+        squad.map((s) => (
+          <article class="benefit-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d={s.path} />
+              </svg>
+            </div>
+            <h3>{s.title}</h3>
+            <p style="font-weight: 600; color: var(--accent); font-size: 13px; margin-bottom: 8px;">{s.sub}</p>
+            <p>{s.desc}</p>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background: #ffffff;">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Who We Love To Serve</span>
+      <h2 class="h2">ALL Video Types, Zero Editing Stress</h2>
+      <p class="lead">
+        Dominate every platform without lifting a finger—repurpose once,
+        publish everywhere.
+      </p>
+    </div>
+
+    <div class="benefits-grid">
+      {
+        audiences.map((a) => (
+          <article class="benefit-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d={a.path} />
+              </svg>
+            </div>
+            <h3>{a.title}</h3>
+            <p>{a.desc}</p>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background: var(--bg-soft);">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Founder's Note</span>
+      <h2 class="h2">Burnout Sucks. Your Time Doesn't.</h2>
+      <p class="lead">
+        We built VidChops so creators, founders, and agencies can focus on
+        filming and growing—while our dedicated editors handle every cut,
+        caption, and revision.
+      </p>
+    </div>
+
+    <div class="benefit-card" style="max-width: 780px; margin-inline: auto; text-align: center;">
+      <div class="benefit-num">BONUS! 🎁</div>
+      <h3>The Video Creator Club + Cheat Code</h3>
+      <p style="margin-top: 8px;">
+        Get our proven system to easily create 12 or more professional videos a
+        month—included free with every VidChops plan.
+      </p>
+    </div>
+  </div>
+</section>

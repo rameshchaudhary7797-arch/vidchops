@@ -1,0 +1,64 @@
+---
+const benefits = [
+  {
+    title: "Daily Content, Done for You",
+    desc: "Post every 24 hours without lifting a finger – your short form edit is prepped, polished, and ready to publish by morning.",
+    path: "M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z",
+  },
+  {
+    title: "Reclaim Your Creative Hours",
+    desc: "Stop editing for hours – we handle the grunt work so you can brainstorm, film, or just enjoy your coffee.",
+    path: "M12 6v6l4 2M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z",
+  },
+  {
+    title: "Your Video A-Team",
+    desc: "Seasoned editors who live and breathe YouTube/TikTok/IG trends (and know how to make your brand pop).",
+    path: "M15 10l4.553-2.276A1 1 0 0 1 21 8.618v6.764a1 1 0 0 1-1.447.894L15 14M5 18h8a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2z",
+  },
+  {
+    title: "Editing That Moves the Needle",
+    desc: "No fluff. Every cut, transition, and caption is engineered to hook viewers… and keep them glued.",
+    path: "M3 3v18h18M18.7 8l-5.1 5.2-2.8-2.7L7 14.3",
+  },
+  {
+    title: "Scale Smarter",
+    desc: "Ditch editing chaos with the 80/20 rule, we handle the grind so you can focus on growth, content, or spending time with friends.",
+    path: "M13 2L3 14h9l-1 8 10-12h-9l1-8z",
+  },
+  {
+    title: "Command Your Market",
+    desc: "Outshine competitors with pro-level edits that scream authority. We delete the stress from your vocabulary.",
+    path: "M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z",
+  },
+  {
+    title: "Watch Time Optimized Edits",
+    desc: 'We tweak pacing, hooks, and flow to boost retention – because bored viewers don’t hit "share".',
+    path: "M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z",
+  },
+];
+---
+
+<section id="benefits" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Key Benefits</span>
+      <h2 class="h2">Everything you need to scale video without hiring.</h2>
+    </div>
+
+    <div class="benefits-grid-2">
+      {
+        benefits.map((b) => (
+          <article class="benefit-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d={b.path} />
+              </svg>
+            </div>
+            <h3>{b.title}</h3>
+            <p>{b.desc}</p>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>

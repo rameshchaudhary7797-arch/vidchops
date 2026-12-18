@@ -1,0 +1,70 @@
+---
+interface Props {
+  videoId: string;
+  title: string;
+  duration?: string;
+  gradient?: string;
+  thumb?: string;
+  vimeoHash?: string;
+}
+
+const {
+  videoId,
+  title,
+  duration = "Watch Video",
+  gradient = "#090d16",
+  thumb,
+  vimeoHash,
+} = Astro.props;
+---
+
+<div
+  class="video-facade"
+  data-video-id={videoId}
+  data-video-title={title}
+  data-vimeo-hash={vimeoHash || ""}
+  style={`background: ${gradient};`}
+>
+  <img
+    src={thumb || `https://vumbnail.com/${videoId}.jpg`}
+    alt={title}
+    loading="lazy"
+    decoding="async"
+    class="video-thumb"
+  />
+  <button
+    type="button"
+    class="video-trigger"
+    aria-label={`Play video: ${title}`}
+  >
+    <span class="play-ring">
+      <svg width="46" height="46" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M8 5.14v14l11-7-11-7z" />
+      </svg>
+    </span>
+  </button>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>(".video-facade").forEach((el) => {
+    const btn = el.querySelector(".video-trigger");
+    btn?.addEventListener(
+      "click",
+      () => {
+        const id = el.dataset.videoId;
+        const title = el.dataset.videoTitle || "Video";
+        const hash = el.dataset.vimeoHash;
+        if (!id) return;
+        const iframe = document.createElement("iframe");
+        const hParam = hash ? `&h=${hash}` : "";
+        iframe.src = `https://player.vimeo.com/video/${id}?autoplay=1&title=0&byline=0&portrait=0${hParam}`;
+        iframe.title = title;
+        iframe.allow = "autoplay; fullscreen; picture-in-picture";
+        iframe.allowFullscreen = true;
+        el.innerHTML = "";
+        el.appendChild(iframe);
+      },
+      { once: true }
+    );
+  });
+</script>

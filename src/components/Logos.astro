@@ -1,0 +1,77 @@
+---
+const creatorLogos = [
+  {
+    name: "Client 1",
+    src: "https://vidchops.com/wp-content/uploads/2021/09/4_a83e9e21a87e507b847e5510cf0c87cf-300x118-1.webp",
+  },
+  {
+    name: "Client 2",
+    src: "https://vidchops.com/wp-content/uploads/2021/09/5_c634579f6987f620c34d0abf493545b1-300x118-1.webp",
+  },
+  {
+    name: "Client 3",
+    src: "https://vidchops.com/wp-content/uploads/2021/09/Untitled-design.webp",
+  },
+  {
+    name: "Client 4",
+    src: "https://vidchops.com/wp-content/uploads/2021/09/2_866551e5d1f82d4923f0954ca8ba3ae3-300x118-1.webp",
+  },
+];
+
+const pressLogos = [
+  {
+    name: "Yahoo Finance",
+    src: "https://vidchops.com/wp-content/uploads/2021/08/72188800-6c60-11e7-958c-55dee7e433f8_Yahoo-Finance_f02ee7419a765384ec911e6972531639.webp",
+    cls: "is-zoom",
+  },
+  {
+    name: "Disrupt",
+    src: "https://vidchops.com/wp-content/uploads/2021/08/dirupt_42725998b2ff362ac7dd47c7c0892144.webp",
+    cls: "is-zoom",
+  },
+  {
+    name: "Thrive Global",
+    src: "https://vidchops.com/wp-content/uploads/2021/08/thrive_471d4e8c56e8f63e75233fa0efecad54.webp",
+    cls: "is-zoom-xl",
+  },
+  {
+    name: "TechBullion",
+    src: "https://vidchops.com/wp-content/uploads/2021/08/Techbullion.webp",
+    cls: "is-zoom-xl",
+  },
+  {
+    name: "Porch",
+    src: "https://vidchops.com/wp-content/uploads/2024/03/porch-logo-2x__opdb-op65fa0348d83cc2-38912704.png",
+    cls: "is-compact",
+  },
+];
+---
+
+<section class="logos-bar" aria-label="Trusted by creators and featured on">
+  <div class="container">
+    <p class="logos-heading">TRUSTED BY 5,000+ CREATORS &amp; FEATURED IN TOP MEDIA</p>
+    <p class="logos-label">Edited for Think Media, Brian G. Johnson, and agencies scaling content 10x.</p>
+  </div>
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      {
+        [...creatorLogos, ...creatorLogos, ...creatorLogos, ...creatorLogos].map((logo) => (
+          <div class="logo-pill">
+            <img src={logo.src} alt={logo.name} loading="lazy" />
+          </div>
+        ))
+      }
+    </div>
+  </div>
+  <div class="marquee-wrap" style="margin-top: 18px;">
+    <div class="marquee-track is-reverse">
+      {
+        [...pressLogos, ...pressLogos, ...pressLogos, ...pressLogos].map((logo) => (
+          <div class={`logo-pill is-press ${logo.cls}`}>
+            <img src={logo.src} alt={logo.name} loading="lazy" />
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

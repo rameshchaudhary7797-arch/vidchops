@@ -1,0 +1,56 @@
+---
+const faqs = [
+  {
+    q: "How fast will I get my edited videos?",
+    a: "Most edits are delivered within 1–2 business days (24 hours on the Pro plan), depending on raw footage length and complexity.",
+  },
+  {
+    q: "How do unlimited revisions work?",
+    a: "Leave frame-accurate comments directly on your draft via Video Proofing. Your dedicated editor will keep refining until you're 100% happy.",
+  },
+  {
+    q: "What types of videos can I request?",
+    a: "YouTube long-form, TikToks, Instagram Reels, YouTube Shorts, video podcasts, VSLs, and paid video ads.",
+  },
+  {
+    q: "How do VidChops credits work and do they roll over?",
+    a: "1 Credit = 1 Long-Form Video (5–60 mins) OR 4 Short-Form Videos (TikToks, Reels, Shorts). You can mix and match each month; unused credits do not roll over.",
+  },
+  {
+    q: "Do I get a dedicated video editor?",
+    a: "Yes! You are matched with a dedicated editor who learns your style, pacing, and brand guidelines so every video stays consistent.",
+  },
+  {
+    q: "Are music, SFX, and stock footage included?",
+    a: "Yes—every plan includes 1M+ royalty-free stock footage clips, motion graphics, sound effects, and licensed music at zero extra cost.",
+  },
+  {
+    q: "Is there a money-back guarantee?",
+    a: "Yes, all plans are backed by a 14-day money-back guarantee so you can try VidChops completely risk-free.",
+  },
+  {
+    q: "Can I pause or cancel anytime?",
+    a: "Yes—there are zero long-term contracts. You can pause or cancel your subscription anytime with one click.",
+  },
+];
+---
+
+<section id="faq" class="section faq-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="h2">Frequently Asked Questions</h2>
+    </div>
+
+    <div class="faq-list">
+      {
+        faqs.map((item) => (
+          <details class="faq-item">
+            <summary>{item.q}</summary>
+            <p>{item.a}</p>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>

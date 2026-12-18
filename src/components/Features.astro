@@ -1,0 +1,49 @@
+---
+const features = [
+  {
+    title: "Your Pro Editing A-Team",
+    desc: "We handpick editors from top channels who eat, sleep, and breathe YouTube best practices. Need cuts that make you look pro? Consider it done. Your brand, polished 24/7 – no hiring headaches required.",
+    path: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75",
+  },
+  {
+    title: "Royalty-Free Media Library",
+    desc: "Every plan includes 1M+ blockbuster-grade stock footage clips, motion graphics, SFX, and music. Your editor weaves them in seamlessly (no extra fees, ever). All rights-cleared and licensed, so you post worry-free.",
+    path: "M9 18V5l12-2v13M6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 16a3 3 0 1 0 0-6 3 3 0 0 0 0 6z",
+  },
+  {
+    title: "Your Editing Guardians",
+    desc: "Need a last-minute tweak? Urgent upload? We're on it. Our support squad works in your timezone, and replies when you want to get on a call, email, text, or whatever your preferred method is. Mon - Fri 9am - 5pm EST.",
+    path: "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z",
+  },
+  {
+    title: "1-2 Day Edits, 24-Hour Fixes",
+    desc: "Most edits land in your inbox within 24 hours. Complex projects? 48 max. Need tweaks? Revisions fly back in 1 day. Meanwhile, competitors are still rendering their first draft.",
+    path: "M13 2L3 14h9l-1 8 10-12h-9l1-8z",
+  },
+];
+---
+
+<section id="features" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Some Of Our Best Features</span>
+      <h2 class="h2">Built for creators who ship every week.</h2>
+    </div>
+
+    <div class="features-grid-2">
+      {
+        features.map((f) => (
+          <article class="benefit-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d={f.path} />
+              </svg>
+            </div>
+            <h3>{f.title}</h3>
+            <p>{f.desc}</p>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
