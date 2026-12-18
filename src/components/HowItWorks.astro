@@ -37,31 +37,93 @@ const steps = [
       <p class="lead">Nothing lets you set it and forget it like VidChops.</p>
     </div>
 
-    <div class="process-video-box">
-      <VideoFacade
-        videoId="641797810"
-        title="How To Place An Order Or Submit A Video Request?"
-        duration="Walkthrough Video"
-      />
-    </div>
-
-    <div class="steps-grid-4">
-      {
-        steps.map((s) => (
-          <div class="step-card">
-            <div class="step-top">
-              <div class="icon-box" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d={s.path} />
-                </svg>
-              </div>
-              <span class="step-num">{s.step}</span>
+    <div class="how-bento-3col">
+      <div class="how-col">
+        {
+          [steps[0], steps[2]].map((s) => (
+            <div class="how-bento-card">
+              <div class="how-big-num">{s.step}</div>
+              <h3>{s.title}</h3>
+              <p>{s.desc}</p>
             </div>
-            <h3>{s.title}</h3>
-            <p>{s.desc}</p>
-          </div>
-        ))
-      }
+          ))
+        }
+      </div>
+
+      <div class="how-center-sticky">
+        <div class="process-video-box" style="margin-bottom: 36px !important;">
+          <VideoFacade
+            videoId="641797810"
+            title="How To Place An Order Or Submit A Video Request?"
+            duration="Walkthrough Video"
+          />
+        </div>
+      </div>
+
+      <div class="how-col">
+        {
+          [steps[1], steps[3]].map((s) => (
+            <div class="how-bento-card">
+              <div class="how-big-num">{s.step}</div>
+              <h3>{s.title}</h3>
+              <p>{s.desc}</p>
+            </div>
+          ))
+        }
+      </div>
     </div>
   </div>
 </section>
+
+<style>
+  .how-bento-3col {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr 1fr;
+    gap: 24px;
+    align-items: start;
+    margin-top: 24px;
+  }
+  .how-col {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .how-center-sticky {
+    position: sticky;
+    top: 100px;
+  }
+  .how-bento-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 26px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+  }
+  .how-big-num {
+    font-size: 32px;
+    font-weight: 800;
+    color: #CBD5E1;
+    line-height: 1;
+    margin-bottom: 14px;
+  }
+  .how-bento-card h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    color: #0F172A;
+  }
+  .how-bento-card p {
+    margin: 0;
+    font-size: 14.5px;
+    color: #64748B;
+    line-height: 1.6;
+  }
+  @media (max-width: 980px) {
+    .how-bento-3col {
+      grid-template-columns: 1fr;
+    }
+    .how-center-sticky {
+      position: static;
+      order: -1;
+    }
+  }
+</style>
