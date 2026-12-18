@@ -212,6 +212,24 @@ const {
         border-radius: 16px !important;
         box-shadow: 0 14px 32px rgba(15, 23, 42, 0.14) !important;
       }
+      #panel-vertical .video-facade {
+        padding: 16px 8px 14px !important;
+        border-radius: 28px !important;
+        border: 2px solid #475569 !important;
+        position: relative !important;
+      }
+      #panel-vertical .video-facade::before {
+        content: "" !important;
+        position: absolute !important;
+        top: 6px !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        width: 42px !important;
+        height: 4px !important;
+        border-radius: 999px !important;
+        background: #475569 !important;
+        z-index: 5 !important;
+      }
 
       /* Clean Circular Red Play Button for v2 */
       .play-ring {
