@@ -82,15 +82,26 @@ const {
         --vc-red-hover: #BE123C;
       }
 
-      .testimonials-grid {
+      .testimonials-grid,
+      .reviews-marquee-track {
         display: grid !important;
         grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
         gap: 24px !important;
         width: 100% !important;
+        max-width: 1120px !important;
+        margin: 0 auto !important;
+        padding: 0 24px !important;
+        animation: none !important;
+      }
+
+      .reviews-marquee-track > .review-card {
+        width: 100% !important;
+        min-width: 0 !important;
       }
 
       @media (max-width: 768px) {
-        .testimonials-grid {
+        .testimonials-grid,
+        .reviews-marquee-track {
           grid-template-columns: 1fr !important;
         }
       }

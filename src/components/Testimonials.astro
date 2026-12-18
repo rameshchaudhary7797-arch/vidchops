@@ -92,7 +92,7 @@ const stories = [
   <div class="reviews-marquee-wrap">
     <div class="reviews-marquee-track">
       {
-        [...stories, ...stories].map((r) => (
+        stories.map((r) => (
           <blockquote class="review-card" style="background: var(--bg-soft);">
             <div class="stars">★★★★★</div>
             <p class="quote">"{r.quote}"</p>
