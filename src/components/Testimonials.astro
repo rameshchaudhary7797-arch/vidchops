@@ -81,25 +81,6 @@ const stories = [
   </div>
 </section>
 
-<script is:inline>
-  document.addEventListener("DOMContentLoaded", function () {
-    var track = document.querySelector(".reviews-marquee-track");
-    if (!track) return;
-    var total = track.children.length;
-    var idx = 0;
-    function perView() { return window.innerWidth <= 768 ? 1 : 2; }
-    function maxIdx() { return Math.max(0, total - perView()); }
-    function update() {
-      var card = track.children[0];
-      var step = card ? card.offsetWidth + 24 : 0;
-      track.style.transform = "translateX(-" + (idx * step) + "px)";
-    }
-    setInterval(function () { idx = idx >= maxIdx() ? 0 : idx + 1; update(); }, 3500);
-    window.addEventListener("resize", update);
-    update();
-  });
-</script>
-
 <section class="section" style="background: #ffffff; overflow: hidden;">
   <div class="container">
     <div class="section-header">
@@ -111,7 +92,7 @@ const stories = [
   <div class="reviews-marquee-wrap">
     <div class="reviews-marquee-track">
       {
-        stories.map((r) => (
+        [...stories, ...stories].map((r) => (
           <blockquote class="review-card" style="background:#FFFFFF; border:1px solid #E2E8F0; border-radius:16px; box-shadow:0 12px 32px rgba(15,23,42,0.06); padding:0; overflow:hidden; display:flex; flex-direction:column; justify-content:space-between;">
             <div style="padding:28px 28px 22px;">
               <div style="font-size:44px; line-height:1; color:#E11D48; font-weight:800; margin-bottom:10px; opacity:0.85;">“</div>
@@ -132,22 +113,3 @@ const stories = [
     </div>
   </div>
 </section>
-
-<script is:inline>
-  document.addEventListener("DOMContentLoaded", function () {
-    var track = document.querySelector(".reviews-marquee-track");
-    if (!track) return;
-    var total = track.children.length;
-    var idx = 0;
-    function perView() { return window.innerWidth <= 768 ? 1 : 2; }
-    function maxIdx() { return Math.max(0, total - perView()); }
-    function update() {
-      var card = track.children[0];
-      var step = card ? card.offsetWidth + 24 : 0;
-      track.style.transform = "translateX(-" + (idx * step) + "px)";
-    }
-    setInterval(function () { idx = idx >= maxIdx() ? 0 : idx + 1; update(); }, 3500);
-    window.addEventListener("resize", update);
-    update();
-  });
-</script>

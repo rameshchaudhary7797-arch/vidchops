@@ -98,18 +98,26 @@ const {
         padding: 12px 24px 24px !important;
       }
 
+      @keyframes revMarquee {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+      }
+
       .reviews-marquee-track {
         display: flex !important;
         gap: 24px !important;
-        width: 100% !important;
-        animation: none !important;
-        transition: transform 0.5s ease !important;
+        width: max-content !important;
+        animation: revMarquee 32s linear infinite !important;
+      }
+
+      .reviews-marquee-wrap:hover .reviews-marquee-track {
+        animation-play-state: paused !important;
       }
 
       .reviews-marquee-track > .review-card {
-        flex: 0 0 calc(50% - 12px) !important;
-        width: calc(50% - 12px) !important;
-        min-width: calc(50% - 12px) !important;
+        flex: 0 0 460px !important;
+        width: 460px !important;
+        min-width: 460px !important;
         box-sizing: border-box !important;
       }
 
