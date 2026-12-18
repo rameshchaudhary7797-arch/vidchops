@@ -76,8 +76,26 @@ const stories = [
               <h3>{s.headline}</h3>
               <p>{s.quote}</p>
               <div class="case-study-author">
-                <strong>{s.name}</strong>
-                <span>{s.role}</span>
+                <div style="display:flex; align-items:center; gap:10px;">
+                  {s.avatar ? (
+                    <img
+                      src={s.avatar}
+                      alt={s.name}
+                      loading="lazy"
+                      decoding="async"
+                      style="width:38px; height:38px; border-radius:50%; object-fit:cover; border:2px solid #E11D48; flex-shrink:0;"
+                    />
+                  ) : (
+                    <span style="width:38px; height:38px; border-radius:50%; background:#0F172A; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:700; font-size:12px; flex-shrink:0; border:2px solid #E11D48;">
+                      {s.name.split(" ").map((n) => n[0]).slice(0, 2).join("")}
+                    </span>
+                  )}
+                  <div>
+                    <strong style="display:block;">{s.name}</strong>
+                    <span>{s.role}</span>
+                  </div>
+                </div>
+                <span style="color:#F59E0B; font-size:14px; letter-spacing:1px;">★★★★★</span>
               </div>
             </div>
           </article>
@@ -104,6 +122,11 @@ const stories = [
     display: flex;
     flex-direction: column;
     gap: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .case-study-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.09);
   }
   .case-study-video {
     padding: 10px;
@@ -131,11 +154,13 @@ const stories = [
     line-height: 1.65;
   }
   .case-study-author {
-    padding-top: 12px;
+    padding-top: 14px;
     border-top: 1px solid #F1F5F9;
     display: flex;
-    flex-direction: column;
-    gap: 2px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
   }
   .case-study-author strong {
     color: #0F172A;
